@@ -12,3 +12,6 @@ O jogo possui três níveis de dificuldade:
 ## Tecnologias utilizadas
 - Python
 - Biblioteca random
+
+## Observações
+Os nomes dos países e das capitais foram padronizados sem o uso de acentos, por simplicidade e consistência nas respostas.
