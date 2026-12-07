@@ -54,10 +54,10 @@ def iniciar():
     for num, modo in modos.items():
         print(f"{num} - {modo}")
 
-    modoEscolhido = input("Escolha uma das categorias para iniciar: ").lower().strip()
+    modo_escolhido = input("Escolha uma das categorias para iniciar: ").lower().strip()
 
     for num, modo in modos.items():
-        if modoEscolhido == modo or modoEscolhido == str(num):
+        if modo_escolhido == modo or modo_escolhido == str(num):
             perguntar(modo)
             return
 
